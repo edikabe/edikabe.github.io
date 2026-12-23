@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 224" stroke="#182520" stroke-width="3" stroke-linejoin="round">
+<g transform="matrix(.94 .2 -.38 .82 121 13)">
+<rect y="25" width="196" height="185" rx="17" fill="#713215" opacity=".22" stroke="none"/>
+<rect y="12" width="196" height="185" rx="17" fill="#a96547"/><rect width="196" height="185" rx="17" fill="#fff5dd"/>
+<rect x="12" y="12" width="172" height="39" rx="6" fill="#24312f"/>
+<g font-family="monospace" font-weight="bold" stroke="none"><text x="22" y="36" font-size="14" fill="white">MOTU 828</text><text x="117" y="39" font-size="22" fill="#7afed5">−42</text></g>
+<circle cx="98" cy="114" r="51" stroke-width="6" stroke-dasharray="3 4" fill="none"/>
+<circle cx="98" cy="115" r="40" fill="#e69465"/><circle cx="98" cy="104" r="40" fill="#ff673e"/><circle cx="98" cy="104" r="33" fill="none" stroke="#ffbe93" stroke-width="2"/><path d="M98 82V65" stroke-width="5"/>
+<g fill="#f0c099"><rect x="10" y="84" width="26" height="23" rx="4"/><rect x="10" y="118" width="26" height="23" rx="4"/><rect x="160" y="84" width="26" height="23" rx="4"/><rect x="160" y="118" width="26" height="23" rx="4"/></g><path d="M17 96h12m-12 34h12m-6-6v12m144-41h12m-12 34h12"/></g></svg>
